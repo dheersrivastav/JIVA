@@ -1,15 +1,36 @@
 {
   "name": "social-dating-app",
   "version": "1.0.0",
-  "main": "index.ts",
+  "main": "expo-router/entry",
   "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "@hookform/resolvers": "^5.7.1",
+    "@react-native-async-storage/async-storage": "^3.1.1",
+    "@supabase/supabase-js": "^2.109.0",
+    "@tanstack/react-query": "^5.101.4",
     "expo": "~57.0.11",
+    "expo-av": "^16.0.8",
+    "expo-haptics": "^57.0.1",
+    "expo-image-manipulator": "^57.0.8",
+    "expo-image-picker": "^57.0.8",
+    "expo-linear-gradient": "^57.0.1",
+    "expo-location": "^57.0.8",
+    "expo-router": "^57.0.11",
+    "expo-secure-store": "^57.0.1",
     "expo-status-bar": "~57.0.1",
     "react": "19.2.3",
-    "react-native": "0.86.2"
+    "react-dom": "19.2.3",
+    "react-hook-form": "^7.85.0",
+    "react-native": "0.86.2",
+    "react-native-gesture-handler": "^3.1.0",
+    "react-native-reanimated": "^4.5.3",
+    "react-native-web": "^0.21.2",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.14"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
+    "babel-plugin-module-resolver": "^5.0.3",
     "typescript": "~6.0.3"
   },
   "scripts": {
